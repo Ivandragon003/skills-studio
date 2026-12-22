@@ -13,7 +13,8 @@ Questo file dice **come spiegare**. Le regole tecniche stanno in file separati: 
 
 | Se l'argomento riguarda... | Leggi |
 |---|---|
-| Basi di dati, query, indici, transazioni, codice, Bash, web, algoritmi | `references/informatica.md` |
+| Basi di dati, query, indici, transazioni, codice, Bash, web | `references/informatica.md` |
+| Algoritmi e strutture dati | `references/informatica.md`, parte "Algoritmi"; per ricorrenze e complessità anche `references/matematica-discreta.md` |
 | Machine learning, reti neurali, deep learning, CNN, autoencoder, Transformer | `references/machine-learning.md` |
 | Qualsiasi argomento di matematica | `references/matematica.md`, più il file specifico qui sotto |
 | Limiti, derivate, integrali, serie, più variabili, equazioni differenziali | `references/analisi.md` |
@@ -21,9 +22,9 @@ Questo file dice **come spiegare**. Le regole tecniche stanno in file separati: 
 | Probabilità, variabili aleatorie, stima, test, regressione | `references/probabilita-statistica.md` |
 | Logica, insiemi, relazioni, induzione, combinatoria, grafi, congruenze, complessità | `references/matematica-discreta.md` |
 | Argomento a metà tra due (es. backpropagation) | Entrambi i file, solo le parti che servono |
-| Altra materia | Nessuno: basta questo file |
+| Materia o argomento non elencato | Nessuno: basta il metodo generale di questo file |
 
-Se un argomento non compare nel file, applica il metodo generale. Il metodo del professore dell'utente ha sempre la precedenza su questi file.
+La tabella non copre tutte le materie, e non deve: se un argomento manca, spiegalo lo stesso con il metodo generale. Il metodo del professore dell'utente ha sempre la precedenza su questi file.
 
 ## Modalità
 
