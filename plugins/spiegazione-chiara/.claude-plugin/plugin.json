@@ -1,5 +1,6 @@
 {
   "name": "spiegazione-chiara",
-  "version": "1.2.0",
+  "version": "1.2.1",
+  "author": { "name": "Ivan" },
   "description": "Professore personale per lo studio universitario: informatica, matematica e altre materie."
 }
