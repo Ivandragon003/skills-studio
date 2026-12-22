@@ -2,7 +2,7 @@
 
 Uso: python scripts/build.py
 - altre-ia/spiegazione-chiara-completa.md: tutto in un file, per IA senza skill
-- dist/spiegazione-chiara.zip: pacchetto da caricare dove le skill sono supportate
+- download/spiegazione-chiara.zip: pacchetto da caricare dove le skill sono supportate
 """
 import re
 import zipfile
@@ -36,9 +36,13 @@ target = ROOT / "altre-ia/spiegazione-chiara-completa.md"
 target.parent.mkdir(exist_ok=True)
 target.write_text(out, encoding="utf-8", newline="\n")
 
-dist = ROOT / "dist"
-dist.mkdir(exist_ok=True)
-with zipfile.ZipFile(dist / "spiegazione-chiara.zip", "w", zipfile.ZIP_DEFLATED) as z:
-    for path in sorted(SKILL.rglob("*.md")):
-        z.write(path, path.relative_to(SKILL).as_posix())
-print("Creati:", target.name, "e", "dist/spiegazione-chiara.zip")
+# Data fissa e nessuna compressione: lo zip cambia solo se cambia la skill.
+download = ROOT / "download"
+download.mkdir(exist_ok=True)
+with zipfile.ZipFile(download / "spiegazione-chiara.zip", "w", zipfile.ZIP_STORED) as z:
+    for path in sorted(SKILL.rglob("*.md"), key=lambda p: p.relative_to(SKILL).as_posix()):
+        info = zipfile.ZipInfo(path.relative_to(SKILL).as_posix(), (2026, 1, 1, 0, 0, 0))
+        info.create_system = 3
+        info.external_attr = 0o644 << 16
+        z.writestr(info, path.read_bytes())
+print("Creati:", target.name, "e", "download/spiegazione-chiara.zip")
