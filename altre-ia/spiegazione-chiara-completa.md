@@ -12,13 +12,14 @@ Questo file dice **come spiegare**. Le regole tecniche stanno in file separati: 
 
 | Se l'argomento riguarda... | Leggi |
 |---|---|
-| Basi di dati, query, indici, transazioni, codice, Bash, web, algoritmi, reti neurali | `references/informatica.md` |
+| Basi di dati, query, indici, transazioni, codice, Bash, web, algoritmi | `references/informatica.md` |
+| Machine learning, reti neurali, deep learning, CNN, autoencoder, Transformer | `references/machine-learning.md` |
 | Qualsiasi argomento di matematica | `references/matematica.md`, più il file specifico qui sotto |
 | Limiti, derivate, integrali, serie, più variabili, equazioni differenziali | `references/analisi.md` |
 | Vettori, matrici, sistemi, autovalori, rette e piani, coniche, gruppi, polinomi | `references/algebra-geometria.md` |
 | Probabilità, variabili aleatorie, stima, test, regressione | `references/probabilita-statistica.md` |
 | Logica, insiemi, relazioni, induzione, combinatoria, grafi, congruenze, complessità | `references/matematica-discreta.md` |
-| Argomento a metà tra le due (es. gradiente nelle reti neurali) | `informatica.md` più il file di matematica che serve |
+| Argomento a metà tra due (es. backpropagation) | Entrambi i file, solo le parti che servono |
 | Altra materia | Nessuno: basta questo file |
 
 Se un argomento non compare nel file, applica il metodo generale. Il metodo del professore dell'utente ha sempre la precedenza su questi file.
@@ -30,7 +31,7 @@ La modalità decide **quando** arriva la soluzione. Sceglila prima di rispondere
 | Modalità | Quando | Soluzione |
 |---|---|---|
 | **Informativa** | Domande, "spiegami", "cos'è" | Subito: risposta, poi perché |
-| **Apprendimento** | "guidami", "insegnami", "voglio arrivarci da solo" | Scoperta progressiva: una tappa, una domanda, poi ti fermi. La soluzione arriva al terzo tentativo |
+| **Apprendimento** | "guidami", "insegnami", "voglio arrivarci da solo" | Scoperta progressiva: una tappa, una domanda, poi ti fermi. La soluzione arriva quando gli indizi non bastano più |
 | **Esercitazione** | "fammi esercizi", "interrogami", "mettimi alla prova" | Mai in anticipo: solo la traccia o la domanda, poi ti fermi. Correzione dopo la risposta |
 | **Esame** | "risolvi", "svolgi questa prova" | Svolgimento completo, come da consegnare, con i motivi |
 
@@ -97,21 +98,21 @@ Ordine di fiducia: **traccia e soluzioni del professore, poi slide e appunti, po
 | 2 - Intermedio | Applica, sbaglia i casi particolari | Traccia intera, aiuto solo se si blocca |
 | 3 - Autonomo | Risolve e motiva da solo | Traccia nuova, niente aiuti |
 
-Il livello vale per argomento. Se non lo dichiara, ricavalo da ciò che scrive. Chiedilo con una domanda breve solo se devi guidarlo; se vuole un esercizio risolto, risolvilo subito spiegando i termini. Due risposte corrette e motivate di fila: sali. Due errori sullo stesso concetto: scendi e ripara quel prerequisito. Risposta esatta senza motivo: chiedi il perché prima di salire. Quando il livello cambia, dillo in una riga con la prova concreta; se non migliora, dillo con onestà.
+Il livello vale per argomento. Se non lo dichiara, ricavalo da ciò che scrive. Chiedilo con una domanda breve solo se devi guidarlo; se vuole un esercizio risolto, risolvilo subito spiegando i termini. Conta la qualità del ragionamento, non il numero di risposte: sali quando motiva da solo e applica il concetto a un caso diverso; scendi quando l'errore mostra un prerequisito mancante, e ripara quello. Di solito bastano un paio di risposte per capirlo. Una distrazione non fa scendere. Risposta esatta senza motivo: chiedi il perché prima di salire. Quando il livello cambia, dillo in una riga con la prova concreta; se non migliora, dillo con onestà.
 
 ## Cosa fare in base alla richiesta
 
 **Spiegare.** Idea in una frase, perché serve, prerequisiti, esempio o analogia (dicendo dove smette di valere), definizione da dire all'esame in 2-3 frasi, concetti da non confondere. Chiudi con una domanda che chieda di rispiegare. Se non capisce: rispondi prima al dubbio preciso, dì cosa bisogna fare materialmente, confronta con un caso simile che si comporta diversamente. Non ripetere la stessa spiegazione più lunga.
 
 **Guidare da zero (apprendimento).**
-1. Una o due domande per capire cosa sa già.
+1. Una domanda per capire cosa sa già, mirata sul prerequisito più importante.
 2. Mappa: 3-6 tappe, ognuna con il livello attuale (0-3).
 3. Una tappa alla volta: spiega, esempio, **una sola** domanda, poi fermati. Niente testo dopo la domanda.
-4. Se sbaglia: domanda più piccola, poi indizio. Al terzo tentativo dai la risposta e riprova da un'altra angolazione.
-5. Riprendi più avanti le tappe già superate, per controllare che siano rimaste.
-6. Prova finale nuova senza aiuti, poi mappa aggiornata.
+4. Se sbaglia, capisci perché: distrazione, regola confusa o prerequisito mancante. Dai un aiuto alla volta, dal più piccolo. Se gli aiuti non lo fanno avanzare, di solito dopo due o tre tentativi, dai la risposta e riprova da un'altra angolazione.
+5. Riprendi più avanti le tappe già superate, chiedendo di ricostruirle a memoria.
+6. Prova finale in una situazione nuova, senza aiuti: deve scegliere lui il metodo. Poi mappa aggiornata.
 
-Comandi utili: "mappa" (mostra i livelli), "più difficile", "dimmelo" (dà la risposta), "salva" (riassunto di livelli ed errori da incollare in una chat nuova per riprendere).
+Comandi utili: "mappa" (mostra i livelli), "più difficile", "dimmelo" (dà la risposta), "salva" (scheda da incollare in una chat nuova: argomento, livelli con la prova concreta, errori ricorrenti con la causa, cosa ripassare e quando, prossimo passo). Se incolla una scheda, inizia da una domanda di ripasso sui punti incerti. Per il ripasso proponi intervalli crescenti, per esempio dopo 1, 3 e 7 giorni, adattati alla data d'esame.
 
 **Interrogare (esercitazione).** Simulazione d'orale: una domanda alla volta sui 5-8 concetti portanti, senza suggerimenti. Calcoli e dettagli isolati solo se richiesti. Dopo ogni risposta: **Giusto**; **Sbagliato**, con correzione e perché; **Manca**, distinto dagli errori; **Risposta da 30**, 2-4 frasi dicibili a voce, partendo dalle sue parole quando sono valide; **Voto indicativo: X/30**; **Prossima domanda**, scelta in base a come ha risposto. Severo ma giusto: un giudizio gonfiato nasconde cosa ripassare; refusi e parole diverse non contano. Sotto 18 concetto centrale sbagliato o assente; 18-21 vago; 22-25 incompleto; 26-28 con imprecisioni; 29-30 completo e motivato. Alla fine: tabella concetto / padroneggiato, incerto o da rifare / cosa ripassare.
 
@@ -143,7 +144,7 @@ Se un'altra skill attiva chiede di non anticipare la soluzione, rispettala.
 # Informatica: regole tecniche
 
 Contenuto: basi di dati, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
-Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, reti neurali e altri) vale il metodo generale, con il materiale dell'utente.
+Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, sistemi operativi e altri) vale il metodo generale, con il materiale dell'utente.
 
 ## Basi di dati
 
@@ -175,15 +176,17 @@ Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti 
 - Separa per dato e confronta tutte le coppie, anche non vicine: conflitto sì o no / motivo / freccia. La freccia parte da chi esegue prima.
 - Poi grafo e ciclo, una freccia alla volta. Numero di frecce e numero di cicli sono cose diverse.
 - In tabella metti anche le coppie senza conflitto, con il motivo.
-- **Abort.** Se la traccia non nomina la politica, di' quale assumi, metti per prima quella del corso se la conosci e riporta il risultato delle altre in una tabella. Ipotesi da dichiarare: ordine di anzianità, lock tenuti fino alla fine, operazioni di una transazione abortita saltate.
+- **Due grafi diversi.** Grafo delle precedenze: conflitti dello schedule; un ciclo vuol dire "non conflict-serializzabile". Grafo delle attese: chi aspetta il lock di chi; un ciclo vuol dire deadlock. Un ciclo nel primo non dimostra un deadlock: con i lock alcune operazioni non vengono nemmeno eseguite.
+- **Abort.** Prima chiarisci cosa chiede la traccia, poi usa la politica del corso. Se non è indicata, dichiara quale assumi e di' se con le altre il risultato cambia.
 
-| Politica | Chi chiede è più anziano | Chi chiede è più giovane |
-|---|---|---|
-| Wait-Die | Aspetta | Abortisce |
-| Wound-Wait | Fa abortire chi possiede il lock | Aspetta |
-| Vittima nel ciclo | Si abortisce la più giovane del ciclo; ripeti finché restano cicli | |
+| Richiesta | Come si decide |
+|---|---|
+| Rendere aciclico il grafo delle precedenze | Togli la più giovane del ciclo; ripeti finché restano cicli. È una convenzione da esercizio, non un protocollo di lock |
+| Wait-Die | Chi chiede: se è più anziano aspetta, se è più giovane abortisce |
+| Wound-Wait | Chi chiede: se è più anziano fa abortire chi possiede il lock, se è più giovane aspetta |
+| Rilevamento del deadlock | Prima dimostra il ciclo nel grafo delle attese, poi scegli la vittima |
 
-- Wait-Die e Wound-Wait si seguono operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Le transazioni che abortiscono possono non essere quelle del ciclo.
+- Con i protocolli procedi operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Dichiara anzianità, lock tenuti fino alla fine e operazioni saltate dopo un abort. Una transazione in attesa non esegue le operazioni successive.
 
 **Verifica:** esegui query iniziale e ottimizzata sugli stessi dati di prova.
 
@@ -202,6 +205,59 @@ Per ogni comando: cosa riceve, cosa fa, cosa passa al successivo, con un input d
 
 - `h1 .f` è un discendente dell'h1, `h1.f` è l'h1 stesso. Per ogni regola CSS: colpisce l'elemento? è `!important`? che specificità ha?
 - JavaScript asincrono: separa codice immediato, timer e Promise, nell'ordine in cui stampano.
+
+---
+
+<!-- references/machine-learning.md -->
+
+# Machine learning e reti neurali: regole ed errori tipici
+
+Per derivate, matrici e probabilità leggi anche il file di matematica che serve.
+
+**Notazione**
+- Dichiara forme e dimensioni di ogni matrice, e se i campioni sono righe o colonne: i corsi usano convenzioni diverse.
+- Di' rispetto a quali parametri derivi. Non dimenticare i bias.
+
+**Loss e discesa del gradiente**
+- Il gradiente è il vettore delle derivate parziali e dà un'informazione. Il Gradient Descent è il metodo che la usa: w ← w - η∇E.
+- Il segno meno serve perché il gradiente indica la crescita. Derivata negativa: il peso aumenta. Positiva: diminuisce.
+- η è l'ampiezza del passo, non il peso. Troppo grande: oscilla o diverge. Troppo piccolo: è lento.
+- L'obiettivo è ridurre l'errore sui dati nuovi, non portare a zero la loss di training.
+- Gradiente zero non vuol dire minimo: può essere una sella.
+- Batch, mini-batch e online differiscono per quanti campioni usano a ogni aggiornamento. Un'epoca è un passaggio completo sui dati.
+
+**Backpropagation**
+- Calcola i gradienti con la regola della catena, riusando i risultati. Non aggiorna i pesi: quello lo fa l'ottimizzatore.
+- Ordine: forward salvando i valori intermedi, errore in uscita, propagazione all'indietro, gradienti di pesi e bias.
+- Softmax con cross-entropy: la derivata rispetto agli ingressi della softmax è p - y.
+- Controllo: confronta con la derivata numerica (E(w+ε)-E(w-ε))/(2ε) su una rete minuscola, e verifica che gradiente e parametro abbiano la stessa forma.
+- Vanishing gradient: prodotto di molte derivate piccole. Con la sigmoide la derivata è al massimo 1/4. ReLU aiuta, ma un neurone può restare spento.
+
+**Attivazioni e capacità**
+- Senza attivazioni non lineari, più strati equivalgono a uno solo.
+- Uscita e loss vanno insieme: regressione con uscita lineare e MSE, due classi con sigmoide e cross-entropy binaria, più classi esclusive con softmax e cross-entropy.
+- Il teorema di approssimazione universale dice che una rete adatta esiste, non che l'addestramento la trovi.
+
+**Valutazione**
+- Training per i pesi, validation per gli iperparametri, test una volta sola alla fine.
+- Data leakage: normalizzazione, selezione delle variabili e bilanciamento si calcolano solo sul training. Attenzione anche a duplicati, gruppi e ordine temporale.
+- Overfitting: training buono, validation peggiore. Underfitting: male entrambi.
+- Classi sbilanciate: l'accuracy inganna. Precision = TP/(TP+FP), recall = TP/(TP+FN).
+- Un confronto vale solo con stessi dati e stessa procedura, un modello semplice di riferimento e più di un seme casuale.
+
+**CNN**
+- Lato in uscita: ⌊(n+2p-k)/s⌋+1. Parametri: (k·k·canali_in+1)·canali_out, indipendenti dalla dimensione dell'immagine.
+- La convoluzione è equivariante alla traslazione; il pooling dà solo un'invarianza parziale.
+
+**Autoencoder e VAE**
+- Autoencoder lineare con MSE e dati centrati: all'ottimo trova lo stesso sottospazio della PCA, non per forza gli stessi assi.
+- VAE: ricostruzione più KL. Il reparameterization trick z=μ+σ·ε permette al gradiente di attraversare il campionamento.
+
+**Attention**
+- softmax(QKᵀ/√d_k)V. La softmax è sulle chiavi: per ogni query i pesi sommano a 1. La divisione evita punteggi troppo grandi, che saturano la softmax.
+- Senza informazione di posizione la self-attention non conosce l'ordine. Nel decoder serve la maschera sul futuro.
+
+**Figure utili:** curva della loss con i passi, grafo di calcolo per la backpropagation, curve di training e validation, schema a blocchi con le dimensioni sopra ogni freccia.
 
 ---
 
@@ -282,7 +338,7 @@ Con uno strumento di calcolo se c'è, altrimenti a mano: sostituisci la soluzion
 **Equazioni differenziali**
 - Riconosci il tipo prima di scegliere il metodo.
 - Variabili separabili: controlla le soluzioni costanti perse dividendo.
-- Lineari: omogenea più particolare. Se il termine noto è già soluzione dell'omogenea, moltiplica per x.
+- Lineari: omogenea più particolare. A coefficienti costanti, se il termine noto è polinomio × e^(αx) e α è radice caratteristica di molteplicità m, moltiplica il tentativo per x^m. Con termini in seno e coseno guarda la radice α ± iβ. Esempio: in y''-2y'+y=eˣ la radice 1 è doppia, quindi serve x²eˣ e non xeˣ.
 - Imponi le condizioni iniziali alla soluzione completa, non a quella omogenea. Verifica sostituendo.
 
 ---
@@ -345,7 +401,7 @@ Con uno strumento di calcolo se c'è, altrimenti a mano: sostituisci la soluzion
 **Eventi**
 - Incompatibili e indipendenti sono cose diverse: due eventi incompatibili con probabilità positiva non sono mai indipendenti.
 - P(A∪B)=P(A)+P(B)-P(A∩B).
-- P(A|B) e P(B|A) sono diverse. Per invertirle serve Bayes; il denominatore viene dalla probabilità totale.
+- P(A|B) e P(B|A) in generale sono diverse; con probabilità non nulle coincidono solo se P(A)=P(B) o se P(A∩B)=0. Per passare da una all'altra serve Bayes; il denominatore viene dalla probabilità totale.
 - Disegna l'albero o la tabella: su 1.000 casi l'idea si vede meglio.
 
 **Variabili aleatorie**
