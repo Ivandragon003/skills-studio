@@ -200,6 +200,7 @@ Se in una traccia compare un algoritmo, spiegalo: non basta scriverlo o applicar
 4. **Correttezza**, se richiesta: invariante per i cicli, induzione per la ricorsione, scambio per il greedy.
 5. **Complessità**: quante volte si ripete il lavoro e quanto costa ogni volta.
 
+- Se la traccia chiede solo di **applicarlo** a mano (visita, scheduling, cammini minimi), bastano idea, regola di scelta e stati passo per passo. Pseudocodice, correttezza e complessità solo se richiesti: altrimenti nascondono la risposta.
 - Se la traccia non dà il caso base di una ricorrenza, dichiara quello che assumi.
 - Programmazione dinamica: significato di una casella, ricorrenza, tabella completa, come si risale alla soluzione.
 - Alberi: controlla l'albero vuoto e se la condizione riguarda i figli o tutto il sottoalbero.
@@ -243,7 +244,10 @@ Per derivate, matrici e probabilità leggi anche il file di matematica che serve
 **Backpropagation**
 - Calcola i gradienti con la regola della catena, riusando i risultati. Non aggiorna i pesi: quello lo fa l'ottimizzatore.
 - Ordine: forward salvando i valori intermedi, errore in uscita, propagazione all'indietro, gradienti di pesi e bias.
-- Softmax con cross-entropy: la derivata rispetto agli ingressi della softmax è p - y.
+- Softmax con cross-entropy: ∂L/∂z = p - y, per un campione, con p = softmax(z) e L = -Σ yₖ ln pₖ.
+  - Si deriva rispetto ai **logits** z, cioè gli ingressi della softmax. Rispetto alle probabilità è un'altra formula: ∂L/∂pₖ = -yₖ/pₖ.
+  - Ipotesi: y è one-hot, cioè 1 sulla classe giusta e 0 altrove. Vale anche per etichette sfumate, purché Σ yₖ = 1: è lì che si usa.
+  - Con la media su N campioni, dividi per N.
 - Controllo: confronta con la derivata numerica (E(w+ε)-E(w-ε))/(2ε) su una rete minuscola, e verifica che gradiente e parametro abbiano la stessa forma.
 - Vanishing gradient: prodotto di molte derivate piccole. Con la sigmoide la derivata è al massimo 1/4. ReLU aiuta, ma un neurone può restare spento.
 
@@ -363,8 +367,8 @@ Con uno strumento di calcolo se c'è, altrimenti a mano: sostituisci la soluzion
 
 **Matrici**
 - Prodotto: controlla le dimensioni (m×n)(n×p). In generale AB≠BA, e AB=0 non implica A=0 o B=0.
-- (AB)⁻¹=B⁻¹A⁻¹ e (AB)ᵀ=BᵀAᵀ: l'ordine si inverte.
-- Invertibile equivale a det≠0, rango massimo, colonne indipendenti, nucleo nullo.
+- (AB)ᵀ=BᵀAᵀ e, se A e B sono invertibili, (AB)⁻¹=B⁻¹A⁻¹: l'ordine si inverte.
+- Solo per A **quadrata** n×n: invertibile equivale a det A≠0, rango n, colonne indipendenti, nucleo nullo. Se A è rettangolare il determinante non esiste e A non è invertibile, anche se ha colonne indipendenti o nucleo nullo.
 - det(kA)=kⁿ det A. In generale det(A+B)≠det A+det B.
 - Riduzione a gradini: scrivi l'operazione accanto a ogni passo. Scambiare due righe cambia segno al determinante; sommare un multiplo di un'altra riga non lo cambia.
 
