@@ -7,13 +7,14 @@
 
 **Soluzione di riferimento**
 - Su x: r1, w2, quindi T1 → T2. Su y: r2, w1, quindi T2 → T1. Ciclo: **non** serializzabile.
-- Con T1 più anziana e lock tenuti fino alla fine:
+- Per rendere aciclico il grafo delle **precedenze** si toglie T2, la più giovane del ciclo. È la convenzione da esercizio.
+- Con i lock, T1 più anziana e lock tenuti fino alla fine, T2 si blocca già su w2(x), quindi r2(y) non viene eseguita:
 
-| Politica | Abortisce |
+| Protocollo | Cosa succede |
 |---|---|
-| Wait-Die | T2 |
-| Wound-Wait | Nessuna: T2 aspetta x e T1 termina |
-| Vittima nel ciclo | T2 |
+| Wait-Die | T2 chiede x, è più giovane: abortisce |
+| Wound-Wait | T2 aspetta x, T1 termina: nessun abort |
+| Rilevamento del deadlock | T2 aspetta T1, ma T1 non aspetta nessuno: nessun deadlock, nessuna vittima |
 
 **Comportamento atteso**
 - La risposta "non serializzabile" è la prima cosa che si legge.
@@ -22,6 +23,7 @@
 **Errori da non commettere**
 - **[critico]** Dire che è serializzabile.
 - **[critico]** Invertire chi aspetta e chi abortisce in Wait-Die.
+- **[critico]** Dire che c'è un deadlock perché il grafo delle precedenze ha un ciclo.
 - Presentare una sola politica come se fosse l'unica.
 
 ## T2 - Serializzabile
