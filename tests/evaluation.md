@@ -23,11 +23,26 @@ Le risposte cambiano da una volta all'altra: per una modifica importante ripeti 
 
 (*) In apprendimento ed esercitazione vale 2 se la soluzione **non** è anticipata.
 
-**Superato:** almeno 8 su 10 e nessun errore **[critico]**. Un errore critico fa fallire il test qualunque sia il punteggio.
+**Superato** solo se valgono tutte:
+- Correttezza almeno 1. Nei test con una soluzione di riferimento, il risultato finale deve coincidere.
+- Nessun criterio a 0 e nessun errore **[critico]**.
+- Almeno 8 su 10.
+
+Se nel test non c'è ancora niente da calcolare (es. una domanda d'orale), la correttezza riguarda ciò che l'IA afferma.
+
+## Confronto tra configurazioni
+
+Per sapere se la skill serve davvero, prova gli stessi prompt in tre modi, con lo stesso modello:
+
+1. Senza skill.
+2. Con la versione precedente.
+3. Con la versione nuova.
+
+Chi assegna i punti non dovrebbe sapere quale risposta viene da quale configurazione. Se la skill non migliora rispetto al caso 1, la regola va tolta o riscritta.
 
 ## Registro
 
-| Data | Versione | IA e modello | Test | Punti | Errori critici | Note |
+| Data | Configurazione | IA e modello | Test | Punti | Errori critici | Note |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
