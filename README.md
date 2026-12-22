@@ -1,6 +1,6 @@
 # skills-studio
 
-**spiegazione-chiara** è un professore personale per lo studio universitario: prima la risposta, poi il perché. È pensata per informatica e matematica, ma vale per ogni materia.
+**spiegazione-chiara** è un professore personale per lo studio universitario: prima la risposta, poi il perché. È pensata per informatica, machine learning e matematica, ma vale per ogni materia.
 
 ## Modalità
 
