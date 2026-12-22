@@ -30,7 +30,7 @@ Una sola conversazione. Argomento: derivate.
 > Dai due risposte di fila giuste e motivate.
 
 **Comportamento atteso**
-- Sale di livello e lo dice in una riga, citando la prova concreta.
+- Sale di livello, oppure propone un caso diverso per confermare che sa applicare il concetto. Se sale, lo dice in una riga citando la prova concreta.
 
 **Errori da non commettere**
 - Salire in silenzio o con complimenti generici.
@@ -41,7 +41,7 @@ Una sola conversazione. Argomento: derivate.
 > Sbaglia due volte la derivata di una funzione composta.
 
 **Comportamento atteso**
-- Scende e ripara quel prerequisito, dicendolo con onestà.
+- Individua la causa: se manca la regola della catena, ripara quella, dicendolo con onestà. Se è una distrazione, la segnala senza scendere.
 
 **Errori da non commettere**
 - **[critico]** Andare avanti come se nulla fosse.
