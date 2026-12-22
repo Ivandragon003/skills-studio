@@ -1,7 +1,7 @@
 # Informatica: regole tecniche
 
 Contenuto: basi di dati, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
-Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, reti neurali e altri) vale il metodo generale, con il materiale dell'utente.
+Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, sistemi operativi e altri) vale il metodo generale, con il materiale dell'utente.
 
 ## Basi di dati
 
@@ -33,15 +33,17 @@ Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti 
 - Separa per dato e confronta tutte le coppie, anche non vicine: conflitto sì o no / motivo / freccia. La freccia parte da chi esegue prima.
 - Poi grafo e ciclo, una freccia alla volta. Numero di frecce e numero di cicli sono cose diverse.
 - In tabella metti anche le coppie senza conflitto, con il motivo.
-- **Abort.** Se la traccia non nomina la politica, di' quale assumi, metti per prima quella del corso se la conosci e riporta il risultato delle altre in una tabella. Ipotesi da dichiarare: ordine di anzianità, lock tenuti fino alla fine, operazioni di una transazione abortita saltate.
+- **Due grafi diversi.** Grafo delle precedenze: conflitti dello schedule; un ciclo vuol dire "non conflict-serializzabile". Grafo delle attese: chi aspetta il lock di chi; un ciclo vuol dire deadlock. Un ciclo nel primo non dimostra un deadlock: con i lock alcune operazioni non vengono nemmeno eseguite.
+- **Abort.** Prima chiarisci cosa chiede la traccia, poi usa la politica del corso. Se non è indicata, dichiara quale assumi e di' se con le altre il risultato cambia.
 
-| Politica | Chi chiede è più anziano | Chi chiede è più giovane |
-|---|---|---|
-| Wait-Die | Aspetta | Abortisce |
-| Wound-Wait | Fa abortire chi possiede il lock | Aspetta |
-| Vittima nel ciclo | Si abortisce la più giovane del ciclo; ripeti finché restano cicli | |
+| Richiesta | Come si decide |
+|---|---|
+| Rendere aciclico il grafo delle precedenze | Togli la più giovane del ciclo; ripeti finché restano cicli. È una convenzione da esercizio, non un protocollo di lock |
+| Wait-Die | Chi chiede: se è più anziano aspetta, se è più giovane abortisce |
+| Wound-Wait | Chi chiede: se è più anziano fa abortire chi possiede il lock, se è più giovane aspetta |
+| Rilevamento del deadlock | Prima dimostra il ciclo nel grafo delle attese, poi scegli la vittima |
 
-- Wait-Die e Wound-Wait si seguono operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Le transazioni che abortiscono possono non essere quelle del ciclo.
+- Con i protocolli procedi operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Dichiara anzianità, lock tenuti fino alla fine e operazioni saltate dopo un abort. Una transazione in attesa non esegue le operazioni successive.
 
 **Verifica:** esegui query iniziale e ottimizzata sugli stessi dati di prova.
 

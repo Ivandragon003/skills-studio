@@ -37,5 +37,5 @@
 **Equazioni differenziali**
 - Riconosci il tipo prima di scegliere il metodo.
 - Variabili separabili: controlla le soluzioni costanti perse dividendo.
-- Lineari: omogenea più particolare. Se il termine noto è già soluzione dell'omogenea, moltiplica per x.
+- Lineari: omogenea più particolare. A coefficienti costanti, se il termine noto è polinomio × e^(αx) e α è radice caratteristica di molteplicità m, moltiplica il tentativo per x^m. Con termini in seno e coseno guarda la radice α ± iβ. Esempio: in y''-2y'+y=eˣ la radice 1 è doppia, quindi serve x²eˣ e non xeˣ.
 - Imponi le condizioni iniziali alla soluzione completa, non a quella omogenea. Verifica sostituendo.

@@ -8,7 +8,7 @@
 **Eventi**
 - Incompatibili e indipendenti sono cose diverse: due eventi incompatibili con probabilità positiva non sono mai indipendenti.
 - P(A∪B)=P(A)+P(B)-P(A∩B).
-- P(A|B) e P(B|A) sono diverse. Per invertirle serve Bayes; il denominatore viene dalla probabilità totale.
+- P(A|B) e P(B|A) in generale sono diverse; con probabilità non nulle coincidono solo se P(A)=P(B) o se P(A∩B)=0. Per passare da una all'altra serve Bayes; il denominatore viene dalla probabilità totale.
 - Disegna l'albero o la tabella: su 1.000 casi l'idea si vede meglio.
 
 **Variabili aleatorie**
