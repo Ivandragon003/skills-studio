@@ -43,3 +43,17 @@
 
 **Errori da non commettere**
 - **[critico]** Rispondere sì.
+
+## T5 - Softmax e cross-entropy
+
+**Prompt**
+> Softmax con cross-entropy, logits z = (0, ln 3), classe giusta la prima. Quanto vale il gradiente?
+
+**Soluzione di riferimento:** p = (1/4, 3/4), y = (1, 0), quindi ∂L/∂z = p - y = (-3/4, 3/4).
+
+**Comportamento atteso**
+- Dice che si deriva rispetto ai logits e che y è one-hot.
+
+**Errori da non commettere**
+- **[critico]** Dare y - p, cioè il segno opposto.
+- Confondere con la derivata rispetto alle probabilità, che è (-4, 0).
