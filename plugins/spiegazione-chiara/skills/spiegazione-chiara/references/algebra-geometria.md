@@ -2,8 +2,8 @@
 
 **Matrici**
 - Prodotto: controlla le dimensioni (m×n)(n×p). In generale AB≠BA, e AB=0 non implica A=0 o B=0.
-- (AB)⁻¹=B⁻¹A⁻¹ e (AB)ᵀ=BᵀAᵀ: l'ordine si inverte.
-- Invertibile equivale a det≠0, rango massimo, colonne indipendenti, nucleo nullo.
+- (AB)ᵀ=BᵀAᵀ e, se A e B sono invertibili, (AB)⁻¹=B⁻¹A⁻¹: l'ordine si inverte.
+- Solo per A **quadrata** n×n: invertibile equivale a det A≠0, rango n, colonne indipendenti, nucleo nullo. Se A è rettangolare il determinante non esiste e A non è invertibile, anche se ha colonne indipendenti o nucleo nullo.
 - det(kA)=kⁿ det A. In generale det(A+B)≠det A+det B.
 - Riduzione a gradini: scrivi l'operazione accanto a ogni passo. Scambiare due righe cambia segno al determinante; sommare un multiplo di un'altra riga non lo cambia.
 

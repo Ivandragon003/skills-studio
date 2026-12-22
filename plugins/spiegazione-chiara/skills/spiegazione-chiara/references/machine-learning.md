@@ -17,7 +17,10 @@ Per derivate, matrici e probabilità leggi anche il file di matematica che serve
 **Backpropagation**
 - Calcola i gradienti con la regola della catena, riusando i risultati. Non aggiorna i pesi: quello lo fa l'ottimizzatore.
 - Ordine: forward salvando i valori intermedi, errore in uscita, propagazione all'indietro, gradienti di pesi e bias.
-- Softmax con cross-entropy: la derivata rispetto agli ingressi della softmax è p - y.
+- Softmax con cross-entropy: ∂L/∂z = p - y, per un campione, con p = softmax(z) e L = -Σ yₖ ln pₖ.
+  - Si deriva rispetto ai **logits** z, cioè gli ingressi della softmax. Rispetto alle probabilità è un'altra formula: ∂L/∂pₖ = -yₖ/pₖ.
+  - Ipotesi: y è one-hot, cioè 1 sulla classe giusta e 0 altrove. Vale anche per etichette sfumate, purché Σ yₖ = 1: è lì che si usa.
+  - Con la media su N campioni, dividi per N.
 - Controllo: confronta con la derivata numerica (E(w+ε)-E(w-ε))/(2ε) su una rete minuscola, e verifica che gradiente e parametro abbiano la stessa forma.
 - Vanishing gradient: prodotto di molte derivate piccole. Con la sigmoide la derivata è al massimo 1/4. ReLU aiuta, ma un neurone può restare spento.
 

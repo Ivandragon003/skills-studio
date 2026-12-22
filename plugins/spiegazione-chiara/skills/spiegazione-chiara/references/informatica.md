@@ -56,6 +56,7 @@ Se in una traccia compare un algoritmo, spiegalo: non basta scriverlo o applicar
 4. **Correttezza**, se richiesta: invariante per i cicli, induzione per la ricorsione, scambio per il greedy.
 5. **Complessità**: quante volte si ripete il lavoro e quanto costa ogni volta.
 
+- Se la traccia chiede solo di **applicarlo** a mano (visita, scheduling, cammini minimi), bastano idea, regola di scelta e stati passo per passo. Pseudocodice, correttezza e complessità solo se richiesti: altrimenti nascondono la risposta.
 - Se la traccia non dà il caso base di una ricorrenza, dichiara quello che assumi.
 - Programmazione dinamica: significato di una casella, ricorrenza, tabella completa, come si risale alla soluzione.
 - Alberi: controlla l'albero vuoto e se la condizione riguarda i figli o tutto il sottoalbero.
