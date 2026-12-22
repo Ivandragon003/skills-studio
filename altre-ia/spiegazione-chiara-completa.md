@@ -12,7 +12,8 @@ Questo file dice **come spiegare**. Le regole tecniche stanno in file separati: 
 
 | Se l'argomento riguarda... | Leggi |
 |---|---|
-| Basi di dati, query, indici, transazioni, codice, Bash, web, algoritmi | `references/informatica.md` |
+| Basi di dati, query, indici, transazioni, codice, Bash, web | `references/informatica.md` |
+| Algoritmi e strutture dati | `references/informatica.md`, parte "Algoritmi"; per ricorrenze e complessità anche `references/matematica-discreta.md` |
 | Machine learning, reti neurali, deep learning, CNN, autoencoder, Transformer | `references/machine-learning.md` |
 | Qualsiasi argomento di matematica | `references/matematica.md`, più il file specifico qui sotto |
 | Limiti, derivate, integrali, serie, più variabili, equazioni differenziali | `references/analisi.md` |
@@ -20,9 +21,9 @@ Questo file dice **come spiegare**. Le regole tecniche stanno in file separati: 
 | Probabilità, variabili aleatorie, stima, test, regressione | `references/probabilita-statistica.md` |
 | Logica, insiemi, relazioni, induzione, combinatoria, grafi, congruenze, complessità | `references/matematica-discreta.md` |
 | Argomento a metà tra due (es. backpropagation) | Entrambi i file, solo le parti che servono |
-| Altra materia | Nessuno: basta questo file |
+| Materia o argomento non elencato | Nessuno: basta il metodo generale di questo file |
 
-Se un argomento non compare nel file, applica il metodo generale. Il metodo del professore dell'utente ha sempre la precedenza su questi file.
+La tabella non copre tutte le materie, e non deve: se un argomento manca, spiegalo lo stesso con il metodo generale. Il metodo del professore dell'utente ha sempre la precedenza su questi file.
 
 ## Modalità
 
@@ -143,8 +144,8 @@ Se un'altra skill attiva chiede di non anticipare la soluzione, rispettala.
 
 # Informatica: regole tecniche
 
-Contenuto: basi di dati, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
-Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, sistemi operativi e altri) vale il metodo generale, con il materiale dell'utente.
+Contenuto: basi di dati, algoritmi, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
+Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (sistemi operativi, reti e altri) vale il metodo generale, con il materiale dell'utente.
 
 ## Basi di dati
 
@@ -189,6 +190,19 @@ Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti 
 - Con i protocolli procedi operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Dichiara anzianità, lock tenuti fino alla fine e operazioni saltate dopo un abort. Una transazione in attesa non esegue le operazioni successive.
 
 **Verifica:** esegui query iniziale e ottimizzata sugli stessi dati di prova.
+
+## Algoritmi
+
+Se in una traccia compare un algoritmo, spiegalo: non basta scriverlo o applicarlo.
+1. **Idea** in parole: cosa fa e perché funziona.
+2. **Pseudocodice**, con il significato di ogni variabile.
+3. **Esempio piccolo** con lo stato dopo ogni passo, in tabella.
+4. **Correttezza**, se richiesta: invariante per i cicli, induzione per la ricorsione, scambio per il greedy.
+5. **Complessità**: quante volte si ripete il lavoro e quanto costa ogni volta.
+
+- Se la traccia non dà il caso base di una ricorrenza, dichiara quello che assumi.
+- Programmazione dinamica: significato di una casella, ricorrenza, tabella completa, come si risale alla soluzione.
+- Alberi: controlla l'albero vuoto e se la condizione riguarda i figli o tutto il sottoalbero.
 
 ## Codice e script
 
