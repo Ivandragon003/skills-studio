@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "plugins/spiegazione-chiara/skills/spiegazione-chiara"
-REFS = ["informatica", "matematica", "analisi", "algebra-geometria",
+REFS = ["informatica", "machine-learning", "matematica", "analisi", "algebra-geometria",
         "probabilita-statistica", "matematica-discreta"]
 
 
