@@ -1,7 +1,7 @@
 # Informatica: regole tecniche
 
-Contenuto: basi di dati, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
-Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (algoritmi, sistemi operativi e altri) vale il metodo generale, con il materiale dell'utente.
+Contenuto: basi di dati, algoritmi, codice e script, comandi in concatenazione, web. Leggi solo la parte che serve.
+Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti (sistemi operativi, reti e altri) vale il metodo generale, con il materiale dell'utente.
 
 ## Basi di dati
 
@@ -46,6 +46,19 @@ Le regole vengono da errori corretti su tracce reali. Per gli argomenti assenti 
 - Con i protocolli procedi operazione per operazione: chi chiede, chi possiede il lock, chi è più anziano. Dichiara anzianità, lock tenuti fino alla fine e operazioni saltate dopo un abort. Una transazione in attesa non esegue le operazioni successive.
 
 **Verifica:** esegui query iniziale e ottimizzata sugli stessi dati di prova.
+
+## Algoritmi
+
+Se in una traccia compare un algoritmo, spiegalo: non basta scriverlo o applicarlo.
+1. **Idea** in parole: cosa fa e perché funziona.
+2. **Pseudocodice**, con il significato di ogni variabile.
+3. **Esempio piccolo** con lo stato dopo ogni passo, in tabella.
+4. **Correttezza**, se richiesta: invariante per i cicli, induzione per la ricorsione, scambio per il greedy.
+5. **Complessità**: quante volte si ripete il lavoro e quanto costa ogni volta.
+
+- Se la traccia non dà il caso base di una ricorrenza, dichiara quello che assumi.
+- Programmazione dinamica: significato di una casella, ricorrenza, tabella completa, come si risale alla soluzione.
+- Alberi: controlla l'albero vuoto e se la condizione riguarda i figli o tutto il sottoalbero.
 
 ## Codice e script
 
