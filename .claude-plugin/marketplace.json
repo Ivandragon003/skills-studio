@@ -1,0 +1,11 @@
+{
+  "name": "skills-studio",
+  "owner": { "name": "Federico" },
+  "plugins": [
+    {
+      "name": "spiegazione-chiara",
+      "source": "./plugins/spiegazione-chiara",
+      "description": "Professore personale per lo studio universitario: informatica, matematica e altre materie."
+    }
+  ]
+}
