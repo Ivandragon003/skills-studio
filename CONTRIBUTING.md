@@ -5,7 +5,7 @@ Grazie! Le pull request sono benvenute, anche piccole.
 ## Cosa serve di più
 
 - Errori trovati usando la skill su esercizi veri.
-- Regole per una materia solo se il modello da solo sbaglia: un file in `references/`, richiamato da `SKILL.md`. La skill deve restare corta.
+- Regole che valgono per più materie. La skill spiega come studiare, non contiene le materie, e deve restare corta e in un solo file.
 - Nuovi test in `tests/`.
 - Prove su altre IA, con i risultati.
 
@@ -13,10 +13,9 @@ Grazie! Le pull request sono benvenute, anche piccole.
 
 1. Fai un fork e crea un ramo.
 2. Modifica solo la skill in `plugins/`. I file in `altre-ia/` e `download/` sono generati.
-3. Se aggiungi un file di materia, inseriscilo anche in `REFS` dentro `scripts/build.py`.
-4. Esegui `python scripts/build.py`.
-5. Prova i test che riguardano la modifica, come spiegato in `tests/evaluation.md`.
-6. Apri la pull request: scrivi cosa cambia, perché, e un esempio prima e dopo.
+3. Esegui `python scripts/build.py`.
+4. Prova i test che riguardano la modifica, come spiegato in `tests/evaluation.md`.
+5. Apri la pull request: scrivi cosa cambia, perché, e un esempio prima e dopo.
 
 ## Regole
 
