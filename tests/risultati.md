@@ -2,6 +2,19 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 24/12/2026 - Versione 1.5.3: orale o scritto
+
+Nasce da chat vere: con una prova scritta tra i file, l'IA faceva fare conti anche a chi preparava l'orale. Con Sonnet, sessioni separate. Test: T8 di [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md).
+
+| Prova | 1.5.2 | Prima bozza della regola | 1.5.3 |
+|---|---|---|---|
+| Orale: spiegazione senza formule da calcolare | 0 su 3 | 3 su 3 | 1 su 1 |
+| Orale: domanda senza calcoli | 2 su 3 | 3 su 3 | 1 su 1 |
+| Non detto: parte dai concetti e chiede quale esame | 0 su 2 | 0 su 2 | 2 su 2 |
+| Scritto: restano conti ed esercizi | non provata | 2 su 2 | 1 su 1 |
+
+**Limiti:** una sola materia e poche prove, lette da Claude sapendo quale versione rispondeva. Non riprovata su Gemini.
+
 ## 23/12/2026 - Versione 1.5.2: una domanda, un voto
 
 Nasce da una chat vera su Gemini: due domande in una e nessun voto previsto nello studio per capitoli. Test: T7 di [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md).
