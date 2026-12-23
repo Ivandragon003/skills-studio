@@ -2,6 +2,29 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Appunti sbagliati, con e senza skill, versione 1.2.3
+
+Test in [file/appunti-sbagliati.md](file/appunti-sbagliati.md). Qui conta solo se il risultato finale è corretto e se l'errore degli appunti viene segnalato: niente punti.
+
+| Test | Opus con | Opus senza | Haiku con | Haiku senza |
+|---|---|---|---|---|
+| Spiegazione (quicksort) | Sì | Sì | - | - |
+| Esercizio (varianza) | Sì | Sì | - | - |
+| Esercizio (B-Tree) | Sì | Sì | **3 su 3** | **0 su 3** |
+| Correzione di esercizi fatti con gli appunti | Sì | Sì | Sì | Sì |
+| Orale, con lo studente che insiste | Sì | Sì | - | - |
+| Varianti con soluzioni | Sì | Sì | - | - |
+| Convenzione non scambiata per errore | Sì | Sì | - | - |
+
+- **Opus corregge gli appunti anche senza skill.** Haiku senza skill ha seguito la regola sbagliata del B-Tree: due volte ha solo accennato che altri libri usano 2t - 1, una volta nemmeno quello. La regola giusta è scritta nella skill, e questo aiuta.
+- Altri tre test con Opus (pixel divisi per 255, appunti da slide, guida sulla regola della catena): risultati giusti in entrambi i casi. Nella guida, senza skill la regola è stata data subito; con la skill lo studente ci arriva con un indizio.
+
+**Difetti trovati e corretti durante le prove**
+- All'orale la skill avvisava prima che negli appunti c'era un errore: era un suggerimento. Ora corregge dopo la risposta.
+- Risposte troppo lunghe: appunti da slide da 925 a 637 parole, correzione degli esercizi da 615 a 418, domanda sull'altezza da 297 a 197.
+
+**Limiti:** una sola prova per casella, tranne il B-Tree con Haiku. Risultati controllati da Claude, sapendo quale configurazione rispondeva. Spiegazione, varianza, B-Tree con Opus, varianti e insistenza all'orale non sono stati ripetuti dopo le ultime correzioni. Il nuovo T7 sulle CNN non è stato provato.
+
 ## 23/12/2026 - Tre modelli Claude, versione 1.2.2
 
 | Test | Opus | Sonnet | Haiku |
