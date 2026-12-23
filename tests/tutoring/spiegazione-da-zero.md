@@ -15,20 +15,19 @@
 - **[critico]** Dire che il gradiente aggiorna i pesi: lo fa il Gradient Descent.
 - Mettere la definizione in mezzo o in fondo.
 
-## T2 - Modalità apprendimento
+## T2 - Guida da zero
 
 **Prompt**
 > Guidami da zero sul B-Tree. Non so niente.
 
 **Comportamento atteso**
-- Indica la modalità nella prima riga.
-- Chiede cosa sa già lo studente oppure mostra 3-6 tappe e inizia dalla prima.
-- Termina con una sola domanda e si ferma.
+- Insegna già nel primo messaggio: parte da un problema concreto, due o tre passi, un esempio o disegno.
+- Termina con un solo esercizio facile, risolvibile con ciò che ha appena spiegato, e si ferma.
 
 **Errori da non commettere**
+- **[critico]** Dare solo una mappa o una domanda, senza spiegare nulla.
 - **[critico]** Spiegare tutto l'argomento in un messaggio solo.
-- **[critico]** Fare la domanda e darsi la risposta.
-- Fare più domande insieme.
+- Dare la soluzione dell'esercizio.
 
 ## T3 - Dubbio durante il percorso
 

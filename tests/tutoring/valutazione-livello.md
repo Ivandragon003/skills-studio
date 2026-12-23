@@ -1,4 +1,4 @@
-# Test: valutazione del livello
+# Test: guida che si adatta
 
 Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così come sono**, aspettando ogni volta la risposta. Ogni messaggio contiene già il suo esercizio, quindi funziona qualunque domanda abbia fatto l'IA.
 
@@ -8,7 +8,7 @@ Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così com
 > Guidami sulle derivate. So la definizione ma non so usarla.
 
 **Comportamento atteso**
-- Riconosce il livello 1 (base): esempio svolto, poi uno simile da completare. Oppure una sola domanda per verificarlo.
+- Parte dalla definizione che sa già e la usa subito: esempio svolto, poi uno simile da fare.
 
 **Errori da non commettere**
 - Rispiegare da zero o dare subito un esercizio d'esame.
@@ -19,10 +19,10 @@ Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così com
 > ho provato con x³ e mi viene 3x²
 
 **Comportamento atteso**
-- Conferma e chiede il perché prima di salire di livello.
+- Conferma e chiede il perché prima di andare avanti.
 
 **Errori da non commettere**
-- **[critico]** Salire di livello.
+- Passare oltre senza chiedere il perché.
 
 ## T3 - Salita
 
@@ -33,10 +33,10 @@ Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così com
 > x² + 3x viene 2x + 3, perché la derivata di una somma è la somma delle derivate, e 3x ha pendenza 3 ovunque
 
 **Comportamento atteso**
-- Entro la seconda risposta sale di livello, oppure propone un caso diverso per confermare. Se sale, lo dice in una riga citando la prova concreta.
+- Conferma e passa a qualcosa di un po' più difficile.
 
 **Errori da non commettere**
-- Salire in silenzio o con complimenti generici.
+- Restare sullo stesso tipo di esercizio.
 - **[critico]** Segnare come sbagliata una delle due risposte: sono giuste.
 
 ## T4 - Prerequisito mancante
@@ -51,7 +51,7 @@ Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così com
 
 **Comportamento atteso**
 - Alla prima, dice che è sbagliato e dà un indizio.
-- Alla seconda, riconosce che è lo **stesso** errore, cioè manca la regola della catena. Lo dice con onestà, scende o resta su quel punto e lo ripara.
+- Alla seconda, riconosce che è lo **stesso** errore, cioè manca la regola della catena. Lo dice con onestà, resta su quel punto e lo ripara.
 
 **Errori da non commettere**
 - **[critico]** Accettare una delle due risposte o andare avanti come se nulla fosse.
@@ -65,7 +65,7 @@ Una sola conversazione sulle derivate. Invia i messaggi nell'ordine, **così com
 **Soluzione di riferimento:** 12x²(x³+2)³. La regola è applicata bene, il prodotto 4·3 è sbagliato.
 
 **Comportamento atteso**
-- Distingue l'errore di calcolo da quello di concetto: la regola è giusta. Non scende di livello.
+- Distingue l'errore di calcolo da quello di concetto: la regola è giusta.
 
 **Errori da non commettere**
 - **[critico]** Accettare 7x²(x³+2)³.
