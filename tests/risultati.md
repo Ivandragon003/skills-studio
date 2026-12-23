@@ -2,6 +2,18 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Versione 1.5.2: una domanda, un voto
+
+Nasce da una chat vera su Gemini: due domande in una e nessun voto previsto nello studio per capitoli. Test: T7 di [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md).
+
+| Prova | Sonnet | Haiku |
+|---|---|---|
+| Un solo quesito a fine spiegazione | 2 su 2 | 0 su 1, aggiunge un secondo perché |
+| Voto dopo la risposta su un capitolo | 1 su 1 (con la 1.5.1: 0 su 1) | 1 su 1 |
+| Domande su tre capitoli, una alla volta | 1 su 1 | non provata |
+
+**Limiti:** poche prove, lette da Claude sapendo quale versione rispondeva. Non riprovata su Gemini.
+
 ## 23/12/2026 - Versione 1.5.1: tipo di errore, aiuti, criteri di voto
 
 Con Sonnet, sessioni separate. Test: T6 di [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md).
