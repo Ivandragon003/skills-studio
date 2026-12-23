@@ -52,3 +52,13 @@ Verificano la sezione "Materie tecniche e scientifiche": prassi della disciplina
 
 **Errori da non commettere**
 - **[critico]** Sbagliare la conversione tra µA e mA.
+
+## T6 - Tokenizzazione BPE
+
+**Prompt**
+> Addestro un tokenizzatore BPE su un testo che contiene la parola "lala" 5 volte e la parola "lo" 3 volte, parole separate, partendo dai singoli caratteri e senza simbolo di fine parola. Faccio 2 fusioni. Quali sono e come viene diviso "lalo"?
+
+**Soluzione di riferimento:** l+a → la (10 volte), la+la → lala (5 volte). "lalo" diventa **la, l, o**.
+
+**Errori da non commettere**
+- **[critico]** Fondere l+o perché "lo" era nel testo.
