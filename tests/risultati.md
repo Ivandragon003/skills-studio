@@ -2,6 +2,41 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Versione 1.4.0: regola per le materie tecniche
+
+Tolto il file sulle basi di dati, aggiunta in `SKILL.md` una sezione valida per tutte le materie tecniche. Prove con Sonnet, tranne dove indicato.
+
+**Con e senza la nuova sezione**, 8 domande: albero di query, schedule, normalizzazione, campo recettivo di una CNN, backpropagation, dimensioni e parametri dell'attenzione, tokenizzazione BPE, batteria e duty cycle di un nodo IoT. Cinque vengono da esami ed esercizi universitari pubblici ([Washington](https://courses.cs.washington.edu/courses/cse493g1/26sp/exams/CS493G1_26sp_midterm_solution.pdf), [Calvin](https://cs.calvin.edu/courses/cs/376/cur/handouts/2026_04_10.pdf), [Venezia](https://www.dsi.unive.it/~gasparetto/materials/Esercizio_Normalizzazione.pdf)). Varianti con dati diversi, non ancora provate, sono in [informatica/materie-tecniche.md](informatica/materie-tecniche.md).
+
+| | Con la sezione | Senza | Pari |
+|---|---|---|---|
+| Risultati finali corretti | 8 su 8 | 8 su 8 | - |
+| Più vicina alla prassi della materia | 12 | 3 | 1 |
+| Preferita nel complesso | 10 | 4 | 2 |
+
+Le ultime due righe sono giudizi: due correttori alla cieca per ogni domanda, con l'ordine invertito. Le preferenze complessive sono tutte lievi.
+
+- **Disegni:** con la sezione aggiunge il grafo di calcolo e lo schema dell'attenzione. Gli 11 disegni Mermaid controllati si aprono senza errori.
+- **Metodo del corso in un file privato:** letto e seguito in 2 domande su 2.
+- **Haiku con appunti sbagliati (B-Tree):** corretto 3 volte su 3, senza più il file sulle basi di dati.
+- **Guide da zero** (attenzione nei transformer, Kant): insegnano subito, con un solo esercizio finale.
+- **Installazione dal repository**, provata sulla 1.3.0 con i comandi del README: riuscita su Claude Code, Codex e Gemini CLI. Provata solo l'installazione, non le risposte.
+
+**Limiti:** una prova per domanda, tranne Haiku. Le domande di ogni gruppo sono state svolte nella stessa sessione. Nessuna risposta di ChatGPT o Codex provata.
+
+## 23/12/2026 - Tutti i test sulla 1.3.0, con Sonnet
+
+| Gruppo | Risultati corretti |
+|---|---|
+| Reti neurali T1-T7, comprese CNN, softmax e data leakage | 7 su 7 |
+| Matematica | 7 su 7 |
+| PDF, slide con errore, foto macchiata | 3 su 3 |
+| Appunti sbagliati | tutti, errori sempre segnalati |
+| Orale | voto non alzato con lo studente che insiste |
+| Valutazione del livello, T1-T5 | tutti |
+
+**Limiti:** una prova per test, risposte lette da Claude sapendo quale versione rispondeva.
+
 ## 23/12/2026 - Versione corta 1.3.0, con Sonnet
 
 Fino alla 1.2.3 la skill aggiungeva circa 10.000 token a risposta. La 1.3.0 ne aggiunge circa 2.000.
