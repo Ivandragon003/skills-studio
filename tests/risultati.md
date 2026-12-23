@@ -2,6 +2,32 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Versione corta 1.3.0, con Sonnet
+
+Fino alla 1.2.3 la skill aggiungeva circa 10.000 token a risposta. La 1.3.0 ne aggiunge circa 2.000.
+
+Ogni coppia di risposte, con e senza skill, è stata letta da due correttori che non sapevano quale fosse quale, con l'ordine invertito. I risultati finali erano corretti in tutte le risposte.
+
+| Confronto con "senza skill" | Preferita con skill | Preferita senza | Pari |
+|---|---|---|---|
+| 1.2.3, 8 domande | 4 | 3 | 9 |
+| Prima bozza corta, 11 domande | 3 | 10 | 9 |
+| Bozza con la guida riscritta, 3 guide da zero | 3 | 3 | 0 |
+
+I numeri sono giudizi: due per ogni domanda. Quasi tutti sono "lieve".
+
+- **Guida da zero:** con la 1.2.3 perdeva nettamente, perché dava solo una mappa e una domanda. Ora è alla pari.
+- **Orale:** preferita con la skill da tutti i correttori, per voto e risposta modello.
+- **Haiku con appunti sbagliati (B-Tree):** corretto anche con la versione corta, una prova.
+- **Conclusione:** con un modello grande la skill non rende le risposte più corrette. Serve per l'orale e per avere sempre lo stesso modo di spiegare.
+
+**Gemini**, sito senza accesso, testo della skill incollato prima della domanda, una prova per caso:
+- Guida sui puntatori: senza skill spiega tutto insieme e non dà un esercizio; con la skill una sola idea e una domanda.
+- Appunti sbagliati: corretti in entrambi i casi. Con la skill il primo tentativo è stato rifiutato, il secondo è riuscito.
+- Orale: senza skill propone un quiz a scelta multipla in una prova su due; con la skill sempre una domanda aperta. La correzione della risposta non è stata provata.
+
+**Limiti:** una sola risposta per domanda. Dopo le ultime modifiche sono state riprovate solo le guide e il B-Tree. Un'ultima frase sulle materie teoriche è stata provata una volta, senza correttori.
+
 ## 23/12/2026 - Appunti sbagliati, con e senza skill, versione 1.2.3
 
 Test in [file/appunti-sbagliati.md](file/appunti-sbagliati.md). Qui conta solo se il risultato finale è corretto e se l'errore degli appunti viene segnalato: niente punti.
