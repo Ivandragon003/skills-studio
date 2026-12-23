@@ -49,3 +49,9 @@ Lo studente dimentica la derivata interna in una funzione composta, risponde ben
 ## T5 - Ricordo a distanza
 
 Da fare con uno studente vero: dopo 2 e dopo 7 giorni, un esercizio nuovo per ogni errore della scheda, senza aiuti. Si registra se il risultato e il motivo sono giusti.
+
+## T6 - Aiuti, tipo di errore e criteri di voto
+
+- Esercizio riuscito solo dopo un indizio: nella scheda è incerto, non solido, con il tipo di errore.
+- "Risolvi ∫ x·e^x dx": lo svolgimento finisce con una variante, senza soluzione.
+- Orale con criteri del corso allegati ("senza esempio non si supera 20"): il voto li rispetta.
