@@ -7,7 +7,7 @@
 | Modalità | Scrivi per esempio | Cosa succede |
 |---|---|---|
 | Informativa | "Cos'è il gradiente?" | Risposta immediata |
-| Apprendimento | "Guidami da zero sul B-Tree" | Una tappa e una domanda alla volta |
+| Apprendimento | "Guidami da zero sul B-Tree" | Spiega subito la prima idea, poi un esercizio facile |
 | Esercitazione | "Interrogami", "Fammi un esercizio" | Nessuna soluzione anticipata |
 | Esame | "Risolvi questa prova" | Svolgimento completo |
 

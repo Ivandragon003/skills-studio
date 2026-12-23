@@ -5,7 +5,7 @@ Grazie! Le pull request sono benvenute, anche piccole.
 ## Cosa serve di più
 
 - Errori trovati usando la skill su esercizi veri.
-- Nuove materie: un file in `references/`, collegato nella tabella di `SKILL.md`.
+- Regole per una materia solo se il modello da solo sbaglia: un file in `references/`, richiamato da `SKILL.md`. La skill deve restare corta.
 - Nuovi test in `tests/`.
 - Prove su altre IA, con i risultati.
 
