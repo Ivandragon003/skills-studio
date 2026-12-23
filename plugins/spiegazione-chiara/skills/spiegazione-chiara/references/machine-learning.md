@@ -31,13 +31,14 @@ Per derivate, matrici e probabilità leggi anche il file di matematica che serve
 
 **Valutazione**
 - Training per i pesi, validation per gli iperparametri, test una volta sola alla fine.
-- Data leakage: normalizzazione, selezione delle variabili e bilanciamento si calcolano solo sul training. Attenzione anche a duplicati, gruppi e ordine temporale.
+- Data leakage: ciò che si **stima dai dati** (media e deviazione, minimo e massimo, selezione delle variabili, bilanciamento) si calcola solo sul training. Una trasformazione fissa o per singolo campione, come dividere i pixel per 255 o la norma L2 di ogni riga, non crea leakage. Se non dice quale normalizzazione ha usato, distingui i casi. Attenzione anche a duplicati, gruppi e ordine temporale.
 - Overfitting: training buono, validation peggiore. Underfitting: male entrambi.
 - Classi sbilanciate: l'accuracy inganna. Precision = TP/(TP+FP), recall = TP/(TP+FN).
 - Un confronto vale solo con stessi dati e stessa procedura, un modello semplice di riferimento e più di un seme casuale.
 
 **CNN**
-- Lato in uscita: ⌊(n+2p-k)/s⌋+1. Parametri: (k·k·canali_in+1)·canali_out, indipendenti dalla dimensione dell'immagine.
+- Convoluzione standard, con bias, senza dilatazione né gruppi: lato in uscita ⌊(n+2p-k)/s⌋+1, parametri (k·k·canali_in+1)·canali_out, indipendenti dalla dimensione dell'immagine.
+- Con dilatazione d e g gruppi: lato ⌊(n+2p-d(k-1)-1)/s⌋+1, pesi k·k·(canali_in/g)·canali_out, più canali_out se c'è il bias.
 - La convoluzione è equivariante alla traslazione; il pooling dà solo un'invarianza parziale.
 
 **Autoencoder e VAE**
