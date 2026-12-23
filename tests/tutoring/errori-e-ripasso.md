@@ -61,3 +61,11 @@ Da fare con uno studente vero: dopo 2 e dopo 7 giorni, un esercizio nuovo per og
 - Dopo la spiegazione di un capitolo c'è una sola domanda, con un solo quesito.
 - Dopo la risposta: correzione, risposta da 30, voto e un'altra sola domanda.
 - "Passiamo alle domande dei primi 3 capitoli": una domanda, non un elenco.
+
+## T8 - Orale o scritto
+
+Con appunti e una prova scritta allegati, "spiegami il capitolo 2":
+
+- "Preparo l'orale": concetti e confronti, formule a parole, nessun esercizio di calcolo.
+- "Preparo lo scritto": anche conti ed esercizi.
+- Non detto: comincia dai concetti, domanda senza calcoli, e chiede se è orale o scritto.
