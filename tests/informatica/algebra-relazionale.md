@@ -2,6 +2,8 @@
 
 Traccia originale, scritta per questo test.
 
+Dove tenere le condizioni di join prima di trasformarle (in un solo σ in alto, oppure ognuna sul suo prodotto) dipende dal corso: vanno bene entrambi i modi.
+
 ## T1 - Albero di esecuzione
 
 **Prompt**
@@ -22,5 +24,4 @@ Traccia originale, scritta per questo test.
 **Errori da non commettere**
 - **[critico]** Riordinare le relazioni già nell'albero iniziale.
 - **[critico]** Dimenticare o inventare una condizione.
-- Disegnare una catena di σ uno sopra l'altro.
 - Usare ASCII art.

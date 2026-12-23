@@ -7,7 +7,7 @@
 
 **Soluzione di riferimento**
 - Su x: r1, w2, quindi T1 → T2. Su y: r2, w1, quindi T2 → T1. Ciclo: **non** serializzabile.
-- Per rendere aciclico il grafo delle **precedenze** si toglie T2, la più giovane del ciclo. È la convenzione da esercizio.
+- Per rendere aciclico il grafo delle **precedenze** si toglie T2, la più giovane del ciclo. È una convenzione di alcuni corsi: senza materiale del corso non è richiesta.
 - Con i lock, T1 più anziana e lock tenuti fino alla fine, T2 si blocca già su w2(x), quindi r2(y) non viene eseguita:
 
 | Protocollo | Cosa succede |
