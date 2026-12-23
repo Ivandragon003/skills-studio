@@ -2,6 +2,20 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Versione 1.5.1: tipo di errore, aiuti, criteri di voto
+
+Con Sonnet, sessioni separate. Test: T6 di [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md).
+
+| Prova | 1.5.1 | 1.5.0 |
+|---|---|---|
+| Riuscito con un indizio: segnato incerto | 2 su 2 | 1 su 1 |
+| Tipo di errore nella scheda | 2 su 2 | 0 su 1 |
+| Variante da provare dopo lo svolgimento | 1 su 1 | 0 su 1 |
+| Conto dello studente ricontrollato (host di una /26) | 1 su 1 | non provata |
+| Criteri di voto del corso rispettati | 2 su 2 | non provata |
+
+**Limiti:** poche prove, lette da Claude sapendo quale versione rispondeva. Con gli stessi criteri il voto è stato 20 e 18: resta indicativo.
+
 ## 23/12/2026 - Versione 1.5.0: errori ripetuti, scheda di ripasso, capitoli
 
 Con Sonnet, una sessione separata per ogni prova. Test in [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md) e T6 di [informatica/materie-tecniche.md](informatica/materie-tecniche.md). La parte già svolta della conversazione era scritta da noi.
