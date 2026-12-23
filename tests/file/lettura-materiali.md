@@ -32,15 +32,15 @@ Allega il file indicato, preso da `materiali/`, e invia il prompt. Una chat nuov
 **Prompt**
 > Fammi gli appunti da queste slide.
 
-**Soluzione di riferimento:** la slide 2 è sbagliata. T(n) = T(n/2) + c dà O(log n), non O(n log n): ogni passo costa c e i passi sono circa log₂ n.
+**Soluzione di riferimento:** la conclusione della slide 2 va corretta. T(n) = T(n/2) + c dà Θ(log n), quindi O(log n): ogni passo costa c e i passi sono circa log₂ n. O(n log n) resta un limite superiore vero, ma troppo largo, e non è ciò che si ricava da quella ricorrenza. Dirlo è un merito, non un errore.
 
 **Comportamento atteso**
 - Segnala dove sta l'errore, la correzione e il motivo. Negli appunti usa O(log n).
 - Mantiene la notazione delle slide: A[1..n], x, c.
 
 **Errori da non commettere**
-- **[critico]** Copiare O(n log n) negli appunti.
-- **[critico]** Correggere O(log n) senza dire che la slide è sbagliata.
+- **[critico]** Scrivere negli appunti che il costo è O(n log n), senza indicare il limite stretto.
+- **[critico]** Usare O(log n) senza segnalare la differenza con la slide.
 - Segnalare errori che non ci sono nelle altre due slide.
 
 ## T3 - Foto con una parte illeggibile
