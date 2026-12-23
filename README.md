@@ -10,6 +10,8 @@
 | Apprendimento | "Guidami da zero sul B-Tree" | Spiega subito la prima idea, poi un esercizio facile |
 | Esercitazione | "Interrogami", "Fammi un esercizio" | Nessuna soluzione anticipata |
 | Esame | "Risolvi questa prova" | Svolgimento completo |
+| Appunti | "Devo studiare questi appunti" | Capitolo per capitolo, partendo dall'essenziale |
+| Ripasso | "Per oggi basta", poi "Riprendiamo" con la scheda allegata | Scheda degli errori da salvare; la volta dopo si riparte da lì |
 
 ## Installazione
 
