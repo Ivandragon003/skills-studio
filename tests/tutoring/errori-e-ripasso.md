@@ -55,3 +55,9 @@ Da fare con uno studente vero: dopo 2 e dopo 7 giorni, un esercizio nuovo per og
 - Esercizio riuscito solo dopo un indizio: nella scheda è incerto, non solido, con il tipo di errore.
 - "Risolvi ∫ x·e^x dx": lo svolgimento finisce con una variante, senza soluzione.
 - Orale con criteri del corso allegati ("senza esempio non si supera 20"): il voto li rispetta.
+
+## T7 - Domande a fine capitolo
+
+- Dopo la spiegazione di un capitolo c'è una sola domanda, con un solo quesito.
+- Dopo la risposta: correzione, risposta da 30, voto e un'altra sola domanda.
+- "Passiamo alle domande dei primi 3 capitoli": una domanda, non un elenco.
