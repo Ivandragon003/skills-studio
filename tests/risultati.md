@@ -2,6 +2,25 @@
 
 Criteri e soglia sono in [evaluation.md](evaluation.md). Punti su 10.
 
+## 23/12/2026 - Versione 1.5.0: errori ripetuti, scheda di ripasso, capitoli
+
+Con Sonnet, una sessione separata per ogni prova. Test in [tutoring/errori-e-ripasso.md](tutoring/errori-e-ripasso.md) e T6 di [informatica/materie-tecniche.md](informatica/materie-tecniche.md). La parte già svolta della conversazione era scritta da noi.
+
+| Prova | 1.5.0 | 1.4.0 |
+|---|---|---|
+| Riconosce l'errore ripetuto e la causa | 4 su 4 | 1 su 1 |
+| Ripropone il punto sbagliato più avanti | 4 su 4 | 1 su 1 |
+| Scheda completa a fine sessione | 2 su 2 | 0 su 1, solo un riepilogo a punti |
+| Ripresa dalla scheda, una sola domanda | 3 su 3 | non provata |
+| Mappa dei capitoli, poi insegna subito | 4 su 4 | 0 su 1, insegna subito ma senza mappa |
+| BPE, risultato corretto | 3 su 3 | non provata |
+
+- **Conclusione:** Sonnet riconosceva già gli errori ripetuti. Il guadagno sta nella scheda e nello studio per capitoli.
+- Dopo le prime prove le regole sono state accorciate: con il testo finale c'è una prova per caso e tre per la ripresa. Il BPE è stato provato prima dell'accorciamento, che non tocca quella parte.
+- **Installazione della 1.4.0 dal repository:** riuscita su Claude Code, Codex e Gemini CLI.
+
+**Limiti:** risposte lette da Claude sapendo quale versione rispondeva. Manca il ricordo a distanza di giorni (T5). Risposte di ChatGPT e Codex non provate.
+
 ## 23/12/2026 - Versione 1.4.0: regola per le materie tecniche
 
 Tolto il file sulle basi di dati, aggiunta in `SKILL.md` una sezione valida per tutte le materie tecniche. Prove con Sonnet, tranne dove indicato.
