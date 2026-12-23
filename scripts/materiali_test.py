@@ -69,6 +69,40 @@ def foto():
     im.convert("1").save(OUT / "foto.png", optimize=True)
 
 
+
+def appunti():
+    note = [
+        ("1. Alberi binari di ricerca", ["A sinistra chiavi minori, a destra maggiori. La visita simmetrica le dà in ordine.",
+                                         "Altezza: la conto in nodi, quindi un albero con un solo nodo ha altezza 1."]),
+        ("2. Ricerca binaria", ["Solo su vettore ordinato. Caso peggiore O(log n)."]),
+        ("3. Quicksort", ["Scelgo un pivot, partiziono, ripeto sulle due parti.",
+                          "Costa O(n log n) sempre, anche nel caso peggiore."]),
+        ("4. Conflitti tra transazioni", ["Due operazioni di transazioni diverse sullo stesso dato, almeno una scrittura."]),
+        ("5. B-Tree di grado minimo t", ["Ogni nodo, radice esclusa, ha almeno t-1 chiavi.",
+                                         "Ogni nodo ha al massimo 2t chiavi. Quando supera il massimo si divide."]),
+        ("6. Derivata del prodotto", ["(f g)' = f' g'"]),
+        ("7. Bayes", ["P(A|B) = P(B|A) P(A) / P(B)"]),
+        ("8. Varianza", ["Var(aX + b) = a Var(X) + b"]),
+        ("9. Sottoreti", ["Con h bit per gli host ho 2^h host utilizzabili."]),
+        ("10. Gradient Descent", ["w = w - eta * gradiente. Il segno meno serve perché il gradiente indica la crescita."]),
+    ]
+    c = canvas.Canvas(str(OUT / "appunti.pdf"), pagesize=(595, 842), invariant=1)
+    y = 790
+    for titolo, righe in note:
+        if y < 120:
+            c.showPage()
+            y = 790
+        c.setFont("Helvetica-Bold", 14)
+        c.drawString(60, y, titolo)
+        c.setFont("Helvetica", 12)
+        for riga in righe:
+            y -= 20
+            c.drawString(60, y, riga)
+        y -= 45
+    c.save()
+
+
 prova()
 slide()
 foto()
+appunti()
